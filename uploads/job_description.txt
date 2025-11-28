@@ -1,0 +1,75 @@
+🧾 Job Description: Graduate Engineer Trainee
+Job Title: Graduate Engineer Trainee (GET)
+Department: Engineering / Product Development
+Location: Bengaluru, India
+Experience: 0–1 years
+Employment Type: Full-Time
+About the Role
+
+We are looking for a passionate and detail-oriented Graduate Engineer Trainee to join our dynamic team. As a GET, you will work under the guidance of senior engineers to design, develop, test, and implement innovative engineering solutions. This role is ideal for fresh graduates who are eager to learn, adapt to new technologies, and contribute to real-world projects across software, automation, and AI-driven systems.
+
+Key Responsibilities
+
+Assist in the design, development, and testing of software or engineering systems.
+
+Support senior engineers in project execution and documentation.
+
+Conduct data analysis, simulation, and performance evaluation for system improvements.
+
+Participate in code reviews, debugging, and troubleshooting of technical issues.
+
+Collaborate with cross-functional teams (QA, Product, Design) to deliver high-quality outputs.
+
+Prepare technical reports, documentation, and presentations for internal reviews.
+
+Stay updated with the latest tools, frameworks, and engineering trends.
+
+Required Skills
+
+Strong understanding of programming fundamentals (Python / Java / C++).
+
+Knowledge of data structures, algorithms, and object-oriented programming.
+
+Familiarity with AI/ML concepts, databases, or web technologies (optional but preferred).
+
+Excellent problem-solving and analytical thinking abilities.
+
+Strong communication and teamwork skills.
+
+Willingness to learn and adapt to new technologies quickly.
+
+Educational Qualification
+
+B.E / B.Tech in Computer Science, Information Technology, Electronics, or related disciplines.
+
+Recent graduates (2024/2025 batch) or final-year students are encouraged to apply.
+
+Preferred Skills (Bonus)
+
+Hands-on experience with any of the following:
+
+Machine Learning / Deep Learning frameworks (TensorFlow, PyTorch)
+
+Web or App Development projects (React, Django, Node.js)
+
+Cloud / DevOps basics (AWS, Azure, Docker)
+
+Version control (Git / GitHub)
+
+Internship or academic project in software, AI/ML, or embedded systems.
+
+Soft Skills
+
+Self-motivated and proactive learner.
+
+Attention to detail and strong organizational skills.
+
+Ability to work effectively in fast-paced, collaborative environments.
+
+Key Performance Indicators (KPIs)
+
+Quality and timeliness of assigned deliverables.
+
+Learning agility and adaptability to project requirements.
+
+Contribution to innovation and continuous improvement.
